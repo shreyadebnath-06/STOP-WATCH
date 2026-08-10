@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: white;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+.container {
+    width: 700px;
+    min-height: 500px;
+
+    border: 2px solid black;
+    border-radius: 25px;
+
+    text-align: center;
+
+    padding: 35px 30px;
+}
+
+/* Heading */
+
+h1 {
+    font-size: 30px;
+    margin: 0 0 45px;
+}
+
+/* Stopwatch display */
+
+#display {
+    font-size: 30px;
+    font-weight: 500;
+
+    margin-bottom: 35px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    margin-bottom: 35px;
+}
+
+button {
+    background: white;
+
+    border: 1.5px solid black;
+    border-radius: 8px;
+
+    padding: 8px 15px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f2f2f2;
+}
+
+/* Laps heading */
+
+h2 {
+    font-size: 24px;
+    font-weight: normal;
+
+    margin: 10px 0 15px;
+}
+
+/* Lap box */
+
+.lap-box {
+    width: 330px;
+    height: 140px;
+
+    border: 2px solid black;
+    border-radius: 20px;
+
+    margin: auto;
+
+    overflow-y: auto;
+}
+
+/* Lap list */
+
+#list {
+    list-style: none;
+
+    padding: 10px;
+    margin: 0;
+}
+
+#list li {
+    font-size: 17px;
+    padding: 5px;
+
+    border-bottom: 1px solid #ddd;
+}
